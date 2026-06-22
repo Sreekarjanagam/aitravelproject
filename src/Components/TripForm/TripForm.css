@@ -1,0 +1,35 @@
+.trip-form {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.trip-form h2 {
+  margin-bottom: 20px;
+}
+
+.trip-form input,
+.trip-form select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #334155;
+  color: white;
+}
+
+.trip-form button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+}
+
+.trip-form button:hover {
+  background: #2563eb;
+}

@@ -1,0 +1,26 @@
+.packing-list {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.packing-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #334155;
+  border-radius: 8px;
+}
+
+.packing-item input {
+  width: 18px;
+  height: 18px;
+}
+
+.packed {
+  text-decoration: line-through;
+  color: #94a3b8;
+}

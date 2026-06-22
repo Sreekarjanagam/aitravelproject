@@ -1,0 +1,22 @@
+.trip-card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.trip-card:hover {
+  transform: translateY(-5px);
+  border-color: #3b82f6;
+}
+
+.trip-card h3 {
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+.trip-card p {
+  margin-bottom: 8px;
+}
